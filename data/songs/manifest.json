@@ -1,0 +1,323 @@
+{
+ "built_at": "2026-12-12T13:29:38.611Z",
+ "version": "9460060d8c32a5c2",
+ "columns": [
+  "artist",
+  "song",
+  "genres",
+  "listeners",
+  "plays",
+  "loved_by",
+  "year",
+  "youtube_id",
+  "spotify_id",
+  "id"
+ ],
+ "count": 5001827,
+ "genres": [
+  [
+   "electronic",
+   688687
+  ],
+  [
+   "rock",
+   665784
+  ],
+  [
+   "pop",
+   530434
+  ],
+  [
+   "hip-hop",
+   468930
+  ],
+  [
+   "indie",
+   447997
+  ],
+  [
+   "rap",
+   368346
+  ],
+  [
+   "alternative",
+   313173
+  ],
+  [
+   "experimental",
+   305308
+  ],
+  [
+   "ambient",
+   247638
+  ],
+  [
+   "singer-songwriter",
+   242812
+  ],
+  [
+   "folk",
+   235742
+  ],
+  [
+   "jazz",
+   229917
+  ],
+  [
+   "punk",
+   221361
+  ],
+  [
+   "metal",
+   207474
+  ],
+  [
+   "indie rock",
+   186209
+  ],
+  [
+   "hardcore",
+   185154
+  ],
+  [
+   "soul",
+   181158
+  ],
+  [
+   "classic rock",
+   180281
+  ],
+  [
+   "black metal",
+   175207
+  ],
+  [
+   "hard rock",
+   164284
+  ],
+  [
+   "alternative rock",
+   149499
+  ],
+  [
+   "j-pop",
+   148297
+  ],
+  [
+   "death metal",
+   145401
+  ],
+  [
+   "dance",
+   142202
+  ],
+  [
+   "r&b",
+   139755
+  ],
+  [
+   "psychedelic",
+   139262
+  ],
+  [
+   "indie pop",
+   135272
+  ],
+  [
+   "soundtrack",
+   127109
+  ],
+  [
+   "progressive rock",
+   124936
+  ],
+  [
+   "post-punk",
+   121024
+  ],
+  [
+   "blues",
+   108504
+  ],
+  [
+   "metalcore",
+   99088
+  ],
+  [
+   "funk",
+   98519
+  ],
+  [
+   "house",
+   97209
+  ],
+  [
+   "synthpop",
+   94083
+  ],
+  [
+   "techno",
+   89393
+  ],
+  [
+   "k-pop",
+   78200
+  ],
+  [
+   "classical",
+   75399
+  ],
+  [
+   "country",
+   71555
+  ],
+  [
+   "trap",
+   71477
+  ],
+  [
+   "lo-fi",
+   70899
+  ],
+  [
+   "shoegaze",
+   69590
+  ],
+  [
+   "acoustic",
+   69558
+  ],
+  [
+   "trance",
+   63273
+  ],
+  [
+   "idm",
+   61914
+  ],
+  [
+   "emo",
+   61269
+  ],
+  [
+   "reggae",
+   51072
+  ],
+  [
+   "dubstep",
+   49247
+  ],
+  [
+   "drum and bass",
+   43577
+  ],
+  [
+   "latin",
+   42470
+  ],
+  [
+   "electropop",
+   31807
+  ],
+  [
+   "disco",
+   31148
+  ],
+  [
+   "grunge",
+   28677
+  ],
+  [
+   "indie folk",
+   13933
+  ],
+  [
+   "hyperpop",
+   9976
+  ],
+  [
+   "reggaeton",
+   8215
+  ],
+  [
+   "afrobeats",
+   5690
+  ],
+  [
+   "edm",
+   3399
+  ],
+  [
+   "dance-pop",
+   1634
+  ]
+ ],
+ "parquet": {
+  "format": 2,
+  "files": [
+   {
+    "name": "listeners-100-up-000.parquet",
+    "songs": 132855,
+    "bytes": 6200344,
+    "listeners": {
+     "min": 100,
+     "max": 11964
+    }
+   },
+   {
+    "name": "listeners-20-99-000.parquet",
+    "songs": 472370,
+    "bytes": 21295085,
+    "listeners": {
+     "min": 20,
+     "max": 99
+    }
+   },
+   {
+    "name": "listeners-10-19-000.parquet",
+    "songs": 513146,
+    "bytes": 21502456,
+    "listeners": {
+     "min": 10,
+     "max": 19
+    }
+   },
+   {
+    "name": "listeners-5-9-000.parquet",
+    "songs": 951822,
+    "bytes": 35789187,
+    "listeners": {
+     "min": 5,
+     "max": 9
+    }
+   },
+   {
+    "name": "listeners-3-4-000.parquet",
+    "songs": 1252220,
+    "bytes": 34011410,
+    "listeners": {
+     "min": 3,
+     "max": 4
+    }
+   },
+   {
+    "name": "listeners-2-2-000.parquet",
+    "songs": 1597440,
+    "bytes": 40726955,
+    "listeners": {
+     "min": 2,
+     "max": 2
+    }
+   },
+   {
+    "name": "listeners-2-2-001.parquet",
+    "songs": 81974,
+    "bytes": 2007968,
+    "listeners": {
+     "min": 2,
+     "max": 2
+    }
+   }
+  ]
+ }
+}
